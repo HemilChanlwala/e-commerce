@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHOP.CO Homepage</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="promo">
+      <p>Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a></p>
+      <button class="promo__close" type="button" aria-label="Close promotion">×</button>
+    </div>
+
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Primary navigation">
+        <button class="nav__menu" type="button" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <a class="logo" href="#">SHOP.CO</a>
+        <div class="nav__links">
+          <a href="#">Shop <span aria-hidden="true"></span></a>
+          <a href="#">On Sale</a>
+          <a href="#">New Arrivals</a>
+          <a href="#">Brands</a>
+        </div>
+        <form class="search" role="search">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" placeholder="Search for products..." aria-label="Search products" />
+        </form>
+        <div class="nav__actions" aria-label="Shopping tools">
+          <button class="icon-btn nav__search" type="button" aria-label="Search">⌕</button>
+          <button class="icon-btn" type="button" aria-label="Cart">
+            ⌔
+            <span class="cart-badge" style="display: none;"></span>
+          </button>
+          <button class="icon-btn" type="button" aria-label="Account">◎</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="wrap hero__inner">
+          <div class="hero__copy">
+            <h1>Find clothes that matches your style</h1>
+            <p>Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality and cater to your sense of style.</p>
+            <a class="button button--dark" href="#new-arrivals">Shop Now</a>
+            <div class="stats" aria-label="Shop statistics">
+              <div><strong>200+</strong><span>International Brands</span></div>
+              <div><strong>2,000+</strong><span>High-Quality Products</span></div>
+              <div><strong>30,000+</strong><span>Happy Customers</span></div>
+            </div>
+          </div>
+          <div class="hero__art" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=900&q=80" alt="Fashion models wearing casual outfits" />
+            <span class="spark spark--small"></span>
+            <span class="spark spark--large"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="brand-strip" aria-label="Featured brands">
+        <div class="wrap brand-strip__inner">
+          <span>VERSACE</span>
+          <span>ZARA</span>
+          <span>GUCCI</span>
+          <span>PRADA</span>
+          <span>Calvin Klein</span>
+        </div>
+      </section>
+
+      <section class="product-section wrap" id="new-arrivals">
+        <h2>New arrivals</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Black T-shirt with tape details" /></div>
+            <h3>T-shirt with Tape Details</h3>
+            <p class="rating"><span>★★★★★</span> 4.5/5</p>
+            <p class="price">$120</p>
+          </article>
+          <article class="product-card">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=600&q=80" alt="Skinny fit blue jeans" /></div>
+            <h3>Skinny Fit Jeans</h3>
+            <p class="rating"><span>★★★★★</span> 3.5/5</p>
+            <p class="price">$240 <s>$260</s> <em>-20%</em></p>
+          </article>
+          <article class="product-card">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=600&q=80" alt="Red checked shirt" /></div>
+            <h3>Checkered Shirt</h3>
+            <p class="rating"><span>★★★★★</span> 4.5/5</p>
+            <p class="price">$180</p>
+          </article>
+          <article class="product-card">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1520975910616-1a32df3826ba?auto=format&fit=crop&w=600&q=80" alt="Orange sleeve striped T-shirt" /></div>
+            <h3>Sleeve Striped T-shirt</h3>
+            <p class="rating"><span>★★★★★</span> 4.5/5</p>
+            <p class="price">$130 <s>$160</s> <em>-30%</em></p>
+          </article>
+        </div>
+        <a class="button button--outline" href="#">View All</a>
+      </section>
+
+      <section class="product-section product-section--divided wrap">
+        <h2>Top selling</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Green vertical striped shirt" /></div>
+            <h3>Vertical Striped Shirt</h3>
+            <p class="rating"><span>★★★★★</span> 5.0/5</p>
+            <p class="price">$212 <s>$232</s> <em>-20%</em></p>
+          </article>
+          <article class="product-card">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1520975910616-1a32df3826ba?auto=format&fit=crop&w=600&q=80" alt="Orange courage graphic T-shirt" /></div>
+            <h3>Courage Graphic T-shirt</h3>
+            <p class="rating"><span>★★★★</span> 4.0/5</p>
+            <p class="price">$145</p>
+          </article>
+          <article class="product-card">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Loose fit bermuda shorts" /></div>
+            <h3>Loose Fit Bermuda Shorts</h3>
+            <p class="rating"><span>★★★</span> 3.0/5</p>
+            <p class="price">$80</p>
+          </article>
+          <article class="product-card">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=600&q=80" alt="Faded black skinny jeans" /></div>
+            <h3>Faded Skinny Jeans</h3>
+            <p class="rating"><span>★★★★★</span> 4.5/5</p>
+            <p class="price">$210</p>
+          </article>
+        </div>
+        <a class="button button--outline" href="#">View All</a>
+      </section>
+
+      <section class="dress wrap" aria-labelledby="dress-title">
+        <h2 id="dress-title">Browse by dress style</h2>
+        <div class="dress__grid">
+          <a class="dress-card dress-card--small" href="#"><span>Casual</span><img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=600&q=80" alt="Casual outfit" /></a>
+          <a class="dress-card dress-card--wide" href="#"><span>Formal</span><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=80" alt="Formal outfit" /></a>
+          <a class="dress-card dress-card--wide" href="#"><span>Party</span><img src="https://images.unsplash.com/photo-1520975910616-1a32df3826ba?auto=format&fit=crop&w=700&q=80" alt="Party outfit" /></a>
+          <a class="dress-card dress-card--small" href="#"><span>Gym</span><img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=600&q=80" alt="Gym outfit" /></a>
+        </div>
+      </section>
+
+      <section class="reviews" aria-labelledby="reviews-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="reviews-title">Our happy customers</h2>
+            <div class="arrows">
+              <button type="button" aria-label="Previous review">←</button>
+              <button type="button" aria-label="Next review">→</button>
+            </div>
+          </div>
+          <div class="review-row">
+            <article class="review-card">
+              <p class="stars">★★★★★</p>
+              <h3>Sarah M. <span>✓</span></h3>
+              <p>"I'm blown away by the quality and style of the clothes I received from Shop.co. From casual wear to elegant dresses, every piece I've bought has exceeded my expectations."</p>
+            </article>
+            <article class="review-card">
+              <p class="stars">★★★★★</p>
+              <h3>Alex K. <span>✓</span></h3>
+              <p>"Finding clothes that align with my personal style used to be a challenge until I discovered Shop.co. The range of options they offer is truly remarkable."</p>
+            </article>
+            <article class="review-card">
+              <p class="stars">★★★★★</p>
+              <h3>James L. <span>✓</span></h3>
+              <p>"As someone who's always on the lookout for unique fashion pieces, I'm thrilled to have stumbled upon Shop.co. The selection of clothes is on-point."</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <section class="newsletter" aria-labelledby="newsletter-title">
+          <h2 id="newsletter-title">Stay upto date about our latest offers</h2>
+          <form>
+            <label><span>✉</span><input type="email" placeholder="Enter your email address" aria-label="Email address" /></label>
+            <button type="submit">Subscribe to Newsletter</button>
+          </form>
+        </section>
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="logo" href="#">SHOP.CO</a>
+            <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+            <div class="socials" aria-label="Social links">
+              <a href="" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.6526 3.80782H43.3995L28.6594 20.6548L46 43.5798H32.4225L21.7881 29.6759L9.61989 43.5798H2.86886L18.6349 25.56L2 3.80782H15.9222L25.5348 16.5165L36.6526 3.80782ZM34.2846 39.5414H38.0232L13.8908 7.63408H9.87892L34.2846 39.5414Z" fill="black"/>
+</svg>
+</a>
+              <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 48L3.374 35.674C1.292 32.066 0.198 27.976 0.2 23.782C0.206 10.67 10.876 0 23.986 0C30.348 0.002 36.32 2.48 40.812 6.976C45.302 11.472 47.774 17.448 47.772 23.804C47.766 36.918 37.096 47.588 23.986 47.588C20.006 47.586 16.084 46.588 12.61 44.692L0 48ZM13.194 40.386C16.546 42.376 19.746 43.568 23.978 43.57C34.874 43.57 43.75 34.702 43.756 23.8C43.76 12.876 34.926 4.02 23.994 4.016C13.09 4.016 4.22 12.884 4.216 23.784C4.214 28.234 5.518 31.566 7.708 35.052L5.71 42.348L13.194 40.386ZM35.968 29.458C35.82 29.21 35.424 29.062 34.828 28.764C34.234 28.466 31.312 27.028 30.766 26.83C30.222 26.632 29.826 26.532 29.428 27.128C29.032 27.722 27.892 29.062 27.546 29.458C27.2 29.854 26.852 29.904 26.258 29.606C25.664 29.308 23.748 28.682 21.478 26.656C19.712 25.08 18.518 23.134 18.172 22.538C17.826 21.944 18.136 21.622 18.432 21.326C18.7 21.06 19.026 20.632 19.324 20.284C19.626 19.94 19.724 19.692 19.924 19.294C20.122 18.898 20.024 18.55 19.874 18.252C19.724 17.956 18.536 15.03 18.042 13.84C17.558 12.682 17.068 12.838 16.704 12.82L15.564 12.8C15.168 12.8 14.524 12.948 13.98 13.544C13.436 14.14 11.9 15.576 11.9 18.502C11.9 21.428 14.03 24.254 14.326 24.65C14.624 25.046 18.516 31.05 24.478 33.624C25.896 34.236 27.004 34.602 27.866 34.876C29.29 35.328 30.586 35.264 31.61 35.112C32.752 34.942 35.126 33.674 35.622 32.286C36.118 30.896 36.118 29.706 35.968 29.458Z" fill="#25D366"/>
+</svg>
+</a>
+              <a href="#" aria-label="Github">⌾</a>
+            </div>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <a href="#">About</a><a href="#">Features</a><a href="#">Works</a><a href="#">Career</a>
+          </div>
+          <div>
+            <h3>Help</h3>
+            <a href="#">Customer Support</a><a href="#">Delivery Details</a><a href="#">Terms & Conditions</a><a href="#">Privacy Policy</a>
+          </div>
+          <div>
+            <h3>FAQ</h3>
+            <a href="#">Account</a><a href="#">Manage Deliveries</a><a href="#">Orders</a><a href="#">Payments</a>
+          </div>
+          <div>
+            <h3>Resources</h3>
+            <a href="#">Free eBooks</a><a href="#">Development Tutorial</a><a href="#">How to - Blog</a><a href="#">Youtube Playlist</a>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p>Shop.co © 2000-2023, All Rights Reserved</p>
+          <div class="payments" aria-label="Accepted payment methods">
+            <span>VISA</span><span>●●</span><span>PayPal</span><span>Pay</span><span>G Pay</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

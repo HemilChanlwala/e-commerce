@@ -1,0 +1,250 @@
+cd "c:\Users\Admin\Desktop\E-COMMERCE"; python - <<'PY'
+from pathlib import Path
+html = '''<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP.CO Category</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="promo">Up to 20% off this month. Use code <strong>SHOP20</strong> at checkout.</div>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="logo" href="#">SHOP.CO</a>
+      <nav class="nav__links">
+        <a href="#">Shop</a>
+        <a href="#">On Sale</a>
+        <a href="#">New Arrivals</a>
+        <a href="#">Brands</a>
+      </nav>
+      <label class="search">
+        <input type="search" placeholder="Search products...">
+      </label>
+      <div class="nav__actions">
+        <button class="icon-btn" type="button">⌕</button>
+        <button class="icon-btn" type="button">
+          🛒
+          <span class="cart-badge" style="display: none;"></span>
+        </button>
+        <button class="icon-btn" type="button">◎</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="category-page">
+    <section class="category-hero wrap">
+      <div>
+        <p class="breadcrumbs">Home <span>/</span> Men <span>/</span> Casual</p>
+        <h1>Casual</h1>
+      </div>
+      <div class="category-summary">
+        <p>Showing 1-9 of 100 products</p>
+        <label class="sort-select">
+          <span>Sort by</span>
+          <select>
+            <option>Most Popular</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+            <option>Newest</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="category-content wrap">
+      <aside class="filters-panel">
+        <div class="filters-header">
+          <h2>Filters</h2>
+          <button class="filter-reset" type="button">Reset</button>
+        </div>
+
+        <div class="filter-group">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="#">T-shirts</a></li>
+            <li><a href="#">Polo</a></li>
+            <li><a href="#">Jeans</a></li>
+            <li><a href="#">Shirts</a></li>
+            <li><a href="#">Jackets</a></li>
+          </ul>
+        </div>
+
+        <div class="filter-group">
+          <h3>Price</h3>
+          <div class="price-range">
+            <input type="range" min="0" max="300" value="120">
+            <div class="price-values"><span>$60</span><span>$240</span></div>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Colors</h3>
+          <div class="color-options">
+            <button class="color-dot active" style="background:#172b4d"></button>
+            <button class="color-dot" style="background:#207567"></button>
+            <button class="color-dot" style="background:#5f259f"></button>
+            <button class="color-dot" style="background:#d93a3a"></button>
+            <button class="color-dot" style="background:#f3a712"></button>
+            <button class="color-dot" style="background:#000"></button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Size</h3>
+          <div class="size-options">
+            <button class="size-pill">XS</button>
+            <button class="size-pill">S</button>
+            <button class="size-pill active">M</button>
+            <button class="size-pill">L</button>
+            <button class="size-pill">XL</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Dress Style</h3>
+          <ul>
+            <li><a href="#">Casual</a></li>
+            <li><a href="#">Formal</a></li>
+            <li><a href="#">Party</a></li>
+            <li><a href="#">Street Style</a></li>
+          </ul>
+        </div>
+
+        <button class="button button--dark apply-filter" type="button">Apply Filter</button>
+      </aside>
+
+      <section class="products-grid">
+        <article class="product-card">
+          <a href="productdetail.html">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1520975910616-1a32df3826ba?auto=format&fit=crop&w=600&q=80" alt="Gradient Graphic T-shirt"></div>
+            <h3>Gradient Graphic T-shirt</h3>
+            <p class="rating"><span>★★★★★</span> 4.5</p>
+            <p class="price">$145</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="productdetail.html">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Polo with Tipping Details"></div>
+            <h3>Polo with Tipping Details</h3>
+            <p class="rating"><span>★★★★☆</span> 4.5</p>
+            <p class="price">$180</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="productdetail.html">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=600&q=80" alt="Black Striped T-shirt"></div>
+            <h3>Black Striped T-shirt</h3>
+            <p class="rating"><span>★★★★★</span> 4.5</p>
+            <p class="price">$120 <s>$150</s> <em>-20%</em></p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="productdetail.html">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Skinny Fit Jeans"></div>
+            <h3>Skinny Fit Jeans</h3>
+            <p class="rating"><span>★★★★☆</span> 4.0</p>
+            <p class="price">$240 <s>$260</s> <em>-20%</em></p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="productdetail.html">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=600&q=80" alt="Checkered Shirt"></div>
+            <h3>Checkered Shirt</h3>
+            <p class="rating"><span>★★★★★</span> 4.5</p>
+            <p class="price">$180</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="productdetail.html">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1520975910616-1a32df3826ba?auto=format&fit=crop&w=600&q=80" alt="Sleeve Striped T-shirt"></div>
+            <h3>Sleeve Striped T-shirt</h3>
+            <p class="rating"><span>★★★★★</span> 4.5</p>
+            <p class="price">$130 <s>$160</s> <em>-30%</em></p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="productdetail.html">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Vertical Striped Shirt"></div>
+            <h3>Vertical Striped Shirt</h3>
+            <p class="rating"><span>★★★★★</span> 5.0</p>
+            <p class="price">$212 <s>$232</s> <em>-20%</em></p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="productdetail.html">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=600&q=80" alt="Courage Graphic T-shirt"></div>
+            <h3>Courage Graphic T-shirt</h3>
+            <p class="rating"><span>★★★★</span> 4.0</p>
+            <p class="price">$145</p>
+          </a>
+        </article>
+        <article class="product-card">
+          <a href="productdetail.html">
+            <div class="product-card__image"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Loose Fit Bermuda Shorts"></div>
+            <h3>Loose Fit Bermuda Shorts</h3>
+            <p class="rating"><span>★★★</span> 3.0</p>
+            <p class="price">$80</p>
+          </a>
+        </article>
+      </section>
+    </section>
+
+    <section class="pagination wrap">
+      <button type="button">← Previous</button>
+      <div class="page-numbers">
+        <button class="active" type="button">1</button>
+        <button type="button">2</button>
+        <button type="button">3</button>
+        <button type="button">4</button>
+        <button type="button">5</button>
+      </div>
+      <button type="button">Next →</button>
+    </section>
+
+    <section class="subscribe wrap">
+      <div class="subscribe-panel">
+        <div>
+          <h2>Stay up to date about our latest offers</h2>
+          <p>Subscribe to receive new arrivals, exclusive deals, and style inspiration.</p>
+        </div>
+        <form>
+          <input type="email" placeholder="Enter your email address">
+          <button type="submit" class="button button--dark">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="#">SHOP.CO</a>
+        <p>Style made easy with smart designs, fast shipping, and free returns.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#">Customer Support</a>
+        <a href="#">Delivery Details</a>
+        <a href="#">Returns</a>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <a href="#">Sizing Guide</a>
+        <a href="#">Gift Cards</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

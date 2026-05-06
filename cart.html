@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHOP.CO Cart</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="promo">
+      <p>Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a></p>
+      <button class="promo__close" type="button" aria-label="Close promotion">×</button>
+    </div>
+
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Primary navigation">
+        <button class="nav__menu" type="button" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <a class="logo" href="#">SHOP.CO</a>
+        <div class="nav__links">
+          <a href="#">Shop <span aria-hidden="true"></span></a>
+          <a href="#">On Sale</a>
+          <a href="#">New Arrivals</a>
+          <a href="#">Brands</a>
+        </div>
+        <form class="search" role="search">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" placeholder="Search for products..." aria-label="Search products" />
+        </form>
+        <div class="nav__actions" aria-label="Shopping tools">
+          <button class="icon-btn nav__search" type="button" aria-label="Search">⌕</button>
+          <button class="icon-btn" type="button" aria-label="Cart">
+            ⌔
+            <span class="cart-badge" style="display: none;"></span>
+          </button>
+          <button class="icon-btn" type="button" aria-label="Account">◎</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="cart-page wrap">
+        <div class="cart-header">
+          <div class="breadcrumb"><a href="index.HTML">Home</a><span aria-hidden="true">›</span><span>Cart</span></div>
+          <h1>YOUR CART</h1>
+        </div>
+
+        <div class="cart-grid">
+          <div class="cart-items">
+            <article class="cart-item">
+              <div class="cart-item__image"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Gradient Graphic T-shirt" /></div>
+              <div class="cart-item__info">
+                <h3>Gradient Graphic T-shirt</h3>
+                <p>Size: Large</p>
+                <p>Color: White</p>
+              </div>
+              <div class="cart-item__price">$145</div>
+              <div class="cart-item__controls">
+                <div class="quantity">
+                  <button type="button" class="qty-btn" aria-label="Decrease quantity">−</button>
+                  <span>1</span>
+                  <button type="button" class="qty-btn" aria-label="Increase quantity">+</button>
+                </div>
+                <button class="cart-item__remove" type="button" aria-label="Remove item">🗑</button>
+              </div>
+            </article>
+
+            <article class="cart-item">
+              <div class="cart-item__image"><img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=600&q=80" alt="Checkered Shirt" /></div>
+              <div class="cart-item__info">
+                <h3>Checkered Shirt</h3>
+                <p>Size: Medium</p>
+                <p>Color: Red</p>
+              </div>
+              <div class="cart-item__price">$180</div>
+              <div class="cart-item__controls">
+                <div class="quantity">
+                  <button type="button" class="qty-btn" aria-label="Decrease quantity">−</button>
+                  <span>1</span>
+                  <button type="button" class="qty-btn" aria-label="Increase quantity">+</button>
+                </div>
+                <button class="cart-item__remove" type="button" aria-label="Remove item">🗑</button>
+              </div>
+            </article>
+
+            <article class="cart-item">
+              <div class="cart-item__image"><img src="https://images.unsplash.com/photo-1520975910616-1a32df3826ba?auto=format&fit=crop&w=600&q=80" alt="Skinny Fit Jeans" /></div>
+              <div class="cart-item__info">
+                <h3>Skinny Fit Jeans</h3>
+                <p>Size: Large</p>
+                <p>Color: Blue</p>
+              </div>
+              <div class="cart-item__price">$240</div>
+              <div class="cart-item__controls">
+                <div class="quantity">
+                  <button type="button" class="qty-btn" aria-label="Decrease quantity">−</button>
+                  <span>1</span>
+                  <button type="button" class="qty-btn" aria-label="Increase quantity">+</button>
+                </div>
+                <button class="cart-item__remove" type="button" aria-label="Remove item">🗑</button>
+              </div>
+            </article>
+          </div>
+
+          <aside class="order-summary">
+            <div class="summary-card">
+              <h2>Order Summary</h2>
+              <div class="summary-row"><span>Subtotal</span><strong>$565</strong></div>
+              <div class="summary-row"><span>Discount (-20%)</span><strong class="text-danger">-$113</strong></div>
+              <div class="summary-row"><span>Delivery Fee</span><strong>$15</strong></div>
+              <div class="summary-row summary-total"><span>Total</span><strong>$467</strong></div>
+              <div class="promo-field">
+                <input type="text" placeholder="Add promo code" aria-label="Promo code" />
+                <button type="button">Apply</button>
+              </div>
+              <a class="button button--dark button--full" href="#">Go to Checkout →</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <section class="newsletter" aria-labelledby="newsletter-title">
+          <h2 id="newsletter-title">Stay upto date about our latest offers</h2>
+          <form>
+            <label><span>✉</span><input type="email" placeholder="Enter your email address" aria-label="Email address" /></label>
+            <button type="submit">Subscribe to Newsletter</button>
+          </form>
+        </section>
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="logo" href="#">SHOP.CO</a>
+            <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+            <div class="socials" aria-label="Social links">
+              <a href="#" aria-label="Twitter">t</a>
+              <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="Instagram">i</a>
+              <a href="#" aria-label="Github">g</a>
+            </div>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <a href="#">About</a><a href="#">Features</a><a href="#">Works</a><a href="#">Career</a>
+          </div>
+          <div>
+            <h3>Help</h3>
+            <a href="#">Customer Support</a><a href="#">Delivery Details</a><a href="#">Terms & Conditions</a><a href="#">Privacy Policy</a>
+          </div>
+          <div>
+            <h3>FAQ</h3>
+            <a href="#">Account</a><a href="#">Manage Deliveries</a><a href="#">Orders</a><a href="#">Payments</a>
+          </div>
+          <div>
+            <h3>Resources</h3>
+            <a href="#">Free eBooks</a><a href="#">Development Tutorial</a><a href="#">How to - Blog</a><a href="#">Youtube Playlist</a>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p>Shop.co © 2000-2023, All Rights Reserved</p>
+          <div class="payments" aria-label="Accepted payment methods">
+            <span>VISA</span><span>●●</span><span>PayPal</span><span>Pay</span><span>G Pay</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
